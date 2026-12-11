@@ -19,7 +19,7 @@
 
 <h1 align="center">Features</h1>
 
-## Adventure
+## Player
 - God Mode
 - Instant Kill
 - DMG Multiplier
